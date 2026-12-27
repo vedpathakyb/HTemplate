@@ -1,0 +1,10 @@
+This is a simple tool to create the skeleton of a reproducer which is required for writing Hibernate reproducers. 
+
+Prequirisites: Installed Database along with schema
+
+Build the project using command: mvn clean compile 
+Execute the project using mvn:exec java
+Choose Database. Enter connection-url,username,password. JDBC driver can either be uploaded OR can be downloaded from the web with exception of Oracle. 
+Add the details of table,columns. It shall create respective tables in the database.
+Choose hibernate version,template. DAOs, configureation file will be autocreated and a reproducer will be ready to download.
+Download the reproducer with "Download" button. 
